@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+# Optional (for generate_ppt_cad.py):
+# cadquery
